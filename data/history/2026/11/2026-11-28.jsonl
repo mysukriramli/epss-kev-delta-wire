@@ -1,0 +1,10 @@
+{"commit_id": 735, "timestamp_utc": "2026-11-28T13:30:23.401732+00:00", "operation": "KEV_INGESTED", "cve_id": "CVE-2026-120705", "epss_score": 0.0, "known_ransomware": "Unknown"}
+{"commit_id": 736, "timestamp_utc": "2026-11-28T13:30:23.401732+00:00", "operation": "KEV_INGESTED", "cve_id": "CVE-2026-129243", "epss_score": 0.0, "known_ransomware": "Unknown"}
+{"commit_id": 737, "timestamp_utc": "2026-11-28T13:30:23.401732+00:00", "operation": "KEV_INGESTED", "cve_id": "CVE-2026-136716", "epss_score": 0.01212, "known_ransomware": "Unknown"}
+{"commit_id": 738, "timestamp_utc": "2026-11-28T13:30:23.401732+00:00", "operation": "SCORE_DELTA", "cve_id": "CVE-2026-131914", "old_score": 0.04292, "new_score": 0.04238, "delta": -0.0005399999999999988}
+{"commit_id": 739, "timestamp_utc": "2026-11-28T13:30:23.401732+00:00", "operation": "SCORE_DELTA", "cve_id": "CVE-2026-132165", "old_score": 0.11053, "new_score": 0.08381, "delta": -0.026720000000000008}
+{"commit_id": 740, "timestamp_utc": "2026-11-28T13:30:23.401732+00:00", "operation": "SCORE_DELTA", "cve_id": "CVE-2026-40217", "old_score": 0.20215, "new_score": 0.2063, "delta": 0.004150000000000015}
+{"commit_id": 741, "timestamp_utc": "2026-11-28T13:30:23.401732+00:00", "operation": "SCORE_DELTA", "cve_id": "CVE-2026-123158", "old_score": 0.14205, "new_score": 0.89631, "delta": 0.75426}
+{"commit_id": 742, "timestamp_utc": "2026-11-28T13:30:23.401732+00:00", "operation": "SCORE_DELTA", "cve_id": "CVE-2026-111497", "old_score": 0.32976, "new_score": 0.99987, "delta": 0.67011}
+{"commit_id": 743, "timestamp_utc": "2026-11-28T13:30:23.401732+00:00", "operation": "SCORE_DELTA", "cve_id": "CVE-2026-93616", "old_score": 0.20905, "new_score": 0.91605, "delta": 0.7070000000000001}
+{"commit_id": 744, "timestamp_utc": "2026-11-28T13:30:23.401732+00:00", "operation": "SCORE_DELTA", "cve_id": "CVE-2026-11645", "old_score": 0.01077, "new_score": 0.00974, "delta": -0.0010299999999999997}
