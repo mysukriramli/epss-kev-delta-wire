@@ -1,0 +1,11 @@
+{"commit_id": 980, "timestamp_utc": "2026-12-09T18:19:16.470138+00:00", "operation": "KEV_INGESTED", "cve_id": "CVE-2026-142748", "epss_score": 0.09176, "known_ransomware": "Unknown"}
+{"commit_id": 981, "timestamp_utc": "2026-12-09T18:19:16.470138+00:00", "operation": "KEV_INGESTED", "cve_id": "CVE-2026-145717", "epss_score": 0.0, "known_ransomware": "Unknown"}
+{"commit_id": 982, "timestamp_utc": "2026-12-09T18:19:16.470138+00:00", "operation": "KEV_INGESTED", "cve_id": "CVE-2026-144435", "epss_score": 0.0, "known_ransomware": "Unknown"}
+{"commit_id": 983, "timestamp_utc": "2026-12-09T18:19:16.470138+00:00", "operation": "KEV_INGESTED", "cve_id": "CVE-2026-131530", "epss_score": 0.0, "known_ransomware": "Unknown"}
+{"commit_id": 984, "timestamp_utc": "2026-12-09T18:19:16.470138+00:00", "operation": "SCORE_DELTA", "cve_id": "CVE-2026-139934", "old_score": 0.04036, "new_score": 0.09728, "delta": 0.056920000000000005}
+{"commit_id": 985, "timestamp_utc": "2026-12-09T18:19:16.470138+00:00", "operation": "SCORE_DELTA", "cve_id": "CVE-2026-87887", "old_score": 0.01841, "new_score": 0.04833, "delta": 0.02992}
+{"commit_id": 986, "timestamp_utc": "2026-12-09T18:19:16.470138+00:00", "operation": "SCORE_DELTA", "cve_id": "CVE-2026-136716", "old_score": 0.54725, "new_score": 0.55343, "delta": 0.006179999999999963}
+{"commit_id": 987, "timestamp_utc": "2026-12-09T18:19:16.470138+00:00", "operation": "SCORE_DELTA", "cve_id": "CVE-2026-132165", "old_score": 0.14952, "new_score": 0.16849, "delta": 0.018970000000000015}
+{"commit_id": 988, "timestamp_utc": "2026-12-09T18:19:16.470138+00:00", "operation": "SCORE_DELTA", "cve_id": "CVE-2026-83548", "old_score": 0.76468, "new_score": 0.78749, "delta": 0.022809999999999997}
+{"commit_id": 989, "timestamp_utc": "2026-12-09T18:19:16.470138+00:00", "operation": "SCORE_DELTA", "cve_id": "CVE-2026-64849", "old_score": 0.53744, "new_score": 0.47371, "delta": -0.06373000000000001}
+{"commit_id": 990, "timestamp_utc": "2026-12-09T18:19:16.470138+00:00", "operation": "SCORE_DELTA", "cve_id": "CVE-2026-72898", "old_score": 0.99095, "new_score": 0.99095, "delta": 0.0}
