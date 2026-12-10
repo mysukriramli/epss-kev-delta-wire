@@ -1,0 +1,21 @@
+{"commit_id": 991, "timestamp_utc": "2026-12-10T20:04:34.744213+00:00", "operation": "KEV_INGESTED", "cve_id": "CVE-2026-136858", "epss_score": 0.01662, "known_ransomware": "Unknown"}
+{"commit_id": 992, "timestamp_utc": "2026-12-10T20:04:34.744213+00:00", "operation": "KEV_INGESTED", "cve_id": "CVE-2026-147577", "epss_score": 0.00991, "known_ransomware": "Unknown"}
+{"commit_id": 993, "timestamp_utc": "2026-12-10T20:04:34.744213+00:00", "operation": "KEV_INGESTED", "cve_id": "CVE-2026-0342", "epss_score": 0.00426, "known_ransomware": "Unknown"}
+{"commit_id": 994, "timestamp_utc": "2026-12-10T20:04:34.744213+00:00", "operation": "KEV_INGESTED", "cve_id": "CVE-2026-23871", "epss_score": 0.01474, "known_ransomware": "Unknown"}
+{"commit_id": 995, "timestamp_utc": "2026-12-10T20:04:34.744213+00:00", "operation": "KEV_INGESTED", "cve_id": "CVE-2026-52910", "epss_score": 0.00407, "known_ransomware": "Unknown"}
+{"commit_id": 996, "timestamp_utc": "2026-12-10T20:04:34.744213+00:00", "operation": "SCORE_DELTA", "cve_id": "CVE-2026-142748", "old_score": 0.09176, "new_score": 0.99064, "delta": 0.89888}
+{"commit_id": 997, "timestamp_utc": "2026-12-10T20:04:34.744213+00:00", "operation": "SCORE_DELTA", "cve_id": "CVE-2026-145717", "old_score": 0.0, "new_score": 0.04357, "delta": 0.04357}
+{"commit_id": 998, "timestamp_utc": "2026-12-10T20:04:34.744213+00:00", "operation": "SCORE_DELTA", "cve_id": "CVE-2026-144435", "old_score": 0.0, "new_score": 0.0249, "delta": 0.0249}
+{"commit_id": 999, "timestamp_utc": "2026-12-10T20:04:34.744213+00:00", "operation": "SCORE_DELTA", "cve_id": "CVE-2026-131530", "old_score": 0.0, "new_score": 0.02379, "delta": 0.02379}
+{"commit_id": 1000, "timestamp_utc": "2026-12-10T20:04:34.744213+00:00", "operation": "SCORE_DELTA", "cve_id": "CVE-2023-25914", "old_score": 0.02202, "new_score": 0.22055, "delta": 0.19852999999999998}
+{"commit_id": 1001, "timestamp_utc": "2026-12-10T20:04:34.744213+00:00", "operation": "SCORE_DELTA", "cve_id": "CVE-2023-25915", "old_score": 0.02964, "new_score": 0.28316, "delta": 0.25352}
+{"commit_id": 1002, "timestamp_utc": "2026-12-10T20:04:34.744213+00:00", "operation": "SCORE_DELTA", "cve_id": "CVE-2026-133968", "old_score": 0.62874, "new_score": 0.78206, "delta": 0.15332}
+{"commit_id": 1003, "timestamp_utc": "2026-12-10T20:04:34.744213+00:00", "operation": "SCORE_DELTA", "cve_id": "CVE-2026-48356", "old_score": 0.76191, "new_score": 0.759, "delta": -0.002909999999999968}
+{"commit_id": 1004, "timestamp_utc": "2026-12-10T20:04:34.744213+00:00", "operation": "SCORE_DELTA", "cve_id": "CVE-2025-61624", "old_score": 0.01305, "new_score": 0.01365, "delta": 0.0005999999999999998}
+{"commit_id": 1005, "timestamp_utc": "2026-12-10T20:04:34.744213+00:00", "operation": "SCORE_DELTA", "cve_id": "CVE-2026-88771", "old_score": 0.79097, "new_score": 0.83116, "delta": 0.04019000000000006}
+{"commit_id": 1006, "timestamp_utc": "2026-12-10T20:04:34.744213+00:00", "operation": "SCORE_DELTA", "cve_id": "CVE-2026-72530", "old_score": 0.02193, "new_score": 0.27466, "delta": 0.25273}
+{"commit_id": 1007, "timestamp_utc": "2026-12-10T20:04:34.744213+00:00", "operation": "SCORE_DELTA", "cve_id": "CVE-2026-33824", "old_score": 0.78001, "new_score": 0.7825, "delta": 0.0024899999999999922}
+{"commit_id": 1008, "timestamp_utc": "2026-12-10T20:04:34.744213+00:00", "operation": "SCORE_DELTA", "cve_id": "CVE-2026-8037", "old_score": 0.99606, "new_score": 0.99794, "delta": 0.0018800000000001038}
+{"commit_id": 1009, "timestamp_utc": "2026-12-10T20:04:34.744213+00:00", "operation": "SCORE_DELTA", "cve_id": "CVE-2026-39808", "old_score": 0.93575, "new_score": 0.93725, "delta": 0.0015000000000000568}
+{"commit_id": 1010, "timestamp_utc": "2026-12-10T20:04:34.744213+00:00", "operation": "SCORE_DELTA", "cve_id": "CVE-2026-56164", "old_score": 0.76998, "new_score": 0.77317, "delta": 0.003190000000000026}
+{"commit_id": 1011, "timestamp_utc": "2026-12-10T20:04:34.744213+00:00", "operation": "SCORE_DELTA", "cve_id": "CVE-2026-15409", "old_score": 0.91485, "new_score": 0.91476, "delta": -9.00000000000345e-05}
