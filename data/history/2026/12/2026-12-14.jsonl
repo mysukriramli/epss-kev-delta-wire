@@ -1,0 +1,2 @@
+{"commit_id": 1077, "timestamp_utc": "2026-12-14T21:29:18.065970+00:00", "operation": "SCORE_DELTA", "cve_id": "CVE-2026-61500", "old_score": 0.5532, "new_score": 0.53249, "delta": -0.020710000000000006}
+{"commit_id": 1078, "timestamp_utc": "2026-12-14T21:29:18.065970+00:00", "operation": "SCORE_DELTA", "cve_id": "CVE-2025-25249", "old_score": 0.03742, "new_score": 0.04021, "delta": 0.002790000000000001}
