@@ -1,0 +1,10 @@
+{"commit_id": 1286, "timestamp_utc": "2026-12-26T11:13:55.374646+00:00", "operation": "SCORE_DELTA", "cve_id": "CVE-2026-156442", "old_score": 0.00868, "new_score": 0.01143, "delta": 0.002749999999999999}
+{"commit_id": 1287, "timestamp_utc": "2026-12-26T11:13:55.374646+00:00", "operation": "SCORE_DELTA", "cve_id": "CVE-2026-156441", "old_score": 0.01404, "new_score": 0.01624, "delta": 0.0022000000000000006}
+{"commit_id": 1288, "timestamp_utc": "2026-12-26T11:13:55.374646+00:00", "operation": "SCORE_DELTA", "cve_id": "CVE-2026-125615", "old_score": 0.74634, "new_score": 0.8246, "delta": 0.07826}
+{"commit_id": 1289, "timestamp_utc": "2026-12-26T11:13:55.374646+00:00", "operation": "SCORE_DELTA", "cve_id": "CVE-2026-144980", "old_score": 0.01172, "new_score": 0.01298, "delta": 0.0012600000000000007}
+{"commit_id": 1290, "timestamp_utc": "2026-12-26T11:13:55.374646+00:00", "operation": "SCORE_DELTA", "cve_id": "CVE-2026-138442", "old_score": 0.02836, "new_score": 0.03128, "delta": 0.0029200000000000025}
+{"commit_id": 1291, "timestamp_utc": "2026-12-26T11:13:55.374646+00:00", "operation": "SCORE_DELTA", "cve_id": "CVE-2026-145459", "old_score": 0.00574, "new_score": 0.01835, "delta": 0.012610000000000001}
+{"commit_id": 1292, "timestamp_utc": "2026-12-26T11:13:55.374646+00:00", "operation": "SCORE_DELTA", "cve_id": "CVE-2026-151754", "old_score": 0.02784, "new_score": 0.07256, "delta": 0.044719999999999996}
+{"commit_id": 1293, "timestamp_utc": "2026-12-26T11:13:55.374646+00:00", "operation": "SCORE_DELTA", "cve_id": "CVE-2026-120017", "old_score": 0.01303, "new_score": 0.01286, "delta": -0.00017}
+{"commit_id": 1294, "timestamp_utc": "2026-12-26T11:13:55.374646+00:00", "operation": "SCORE_DELTA", "cve_id": "CVE-2026-131524", "old_score": 0.09849, "new_score": 0.15465, "delta": 0.056160000000000015}
+{"commit_id": 1295, "timestamp_utc": "2026-12-26T11:13:55.374646+00:00", "operation": "SCORE_DELTA", "cve_id": "CVE-2026-136858", "old_score": 0.685, "new_score": 0.69528, "delta": 0.010279999999999956}
